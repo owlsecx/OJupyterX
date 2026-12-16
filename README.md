@@ -19,8 +19,7 @@ jupyter_server / notebook_config · jupyterhub_config · auth · binds · XSRF �
 
 ---
 
-> ⚠️ **AUTHORISED SECURITY TESTING USE ONLY.** Audit only Jupyter deployments you
-> own or are explicitly permitted to assess.
+> ⚠️ **AUTHORISED USE ONLY** — Audit only Jupyter deployments you own or are explicitly permitted to assess. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -59,6 +58,12 @@ report plus the hardened template to fix it.
 - **Hardened templates** (`--template`), rule catalogue (`--list-rules` / `--explain`)
 - **Self-test** (`--demo`) with an insecure sample deployment
 - Interactive menu-driven TUI and a full non-interactive CLI
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
 
 ## 📥 Install
 
