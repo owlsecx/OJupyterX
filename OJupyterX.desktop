@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OJupyterX
+GenericName=Offline Jupyter / JupyterHub Config Auditor
+Comment=Offline Jupyter / JupyterHub configuration auditor — jupyter_server/notebook_config, jupyterhub_config; auth, binds, XSRF, CORS, TLS, secrets; CWE/ATT&CK, A–F grade & SARIF
+Exec=x-terminal-emulator -e bash -c "OJupyterX; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OScan;
+Keywords=OJupyterX;owlsec;jupyter;jupyterhub;notebook;audit;token;xsrf;cors;
+StartupNotify=true
